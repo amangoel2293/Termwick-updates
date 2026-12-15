@@ -1,9 +1,10 @@
 {
-  "version": "1.5.0",
-  "date": "2026-12-15",
+  "version": "1.6.0",
+  "date": "2026-12-16",
   "notes": [
-    "Groundwork for Relay Pro: licence activation (Help → Licence…) and a 14-day trial, switched off in this version, so every feature stays free",
-    "Updated build pipeline (Node 24 GitHub Actions)"
+    "Relay is now called Termwick: same app, new name",
+    "Your sessions, saved passwords, backups and licence carry over automatically on first launch",
+    "Install to C:\\Program Files\\Termwick; you can delete the old Relay folder afterwards"
   ],
   "download": "https://github.com/amangoel2293/Relay/actions/workflows/build-windows.yml"
 }
