@@ -1,11 +1,12 @@
 {
-  "version": "1.3.7",
+  "version": "1.4.0",
   "date": "2026-12-15",
   "notes": [
-    "Fix: terminal-type retry no longer stops after \"Retrying with xterm\u2026\" on devices that drop the connection",
-    "Fix: \"Unable to request a pseudo-terminal\": Relay falls back to xterm / vt100 / raw shell automatically",
-    "Fix: Files panel (SFTP/SCP) now works on Huawei VRP (ATN/NE) and other devices that allow only one channel per connection",
-    "SFTP/SCP never hang: clear timeout and automatic SCP fallback"
+    "Automation: run commands on many devices in parallel, export to text files and CSV (Ctrl+Shift+J)",
+    "Config backup with device-type detection; a new file is saved only when the config changed",
+    "Backups & diff: side-by-side comparison of any two backups",
+    "Templated snippets with {{field}} / {{field:default}}",
+    "Optional: turn off paging after login (Settings → Terminal)"
   ],
   "download": "https://github.com/amangoel2293/Relay/actions/workflows/build-windows.yml"
 }
