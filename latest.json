@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "2026-12-16",
   "notes": [
-    "Relay is now called Termwick: same app, new name",
-    "Your sessions, saved passwords, backups and licence carry over automatically on first launch",
-    "Install to C:\\Program Files\\Termwick; you can delete the old Relay folder afterwards"
+    "Much smoother scrolling with many tabs open: terminals are drawn with the graphics card, and background tabs no longer redraw",
+    "Smooth scrolling is now off by default because it made the wheel feel sluggish; you can turn it back on in Settings → Terminal",
+    "Fixed: scroll jumps in tile view and after switching tabs"
   ],
   "download": "https://github.com/amangoel2293/Relay/actions/workflows/build-windows.yml"
 }
