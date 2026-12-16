@@ -1,10 +1,9 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "date": "2026-12-16",
   "notes": [
-    "Much smoother scrolling with many tabs open: terminals are drawn with the graphics card, and background tabs no longer redraw",
-    "Smooth scrolling is now off by default because it made the wheel feel sluggish; you can turn it back on in Settings → Terminal",
-    "Fixed: scroll jumps in tile view and after switching tabs"
+    "New: Import from Xshell (File → Import from Xshell…). It finds your Xshell sessions automatically and keeps your folders",
+    "Includes 1.6.1's smoother scrolling with many tabs open"
   ],
   "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml"
 }
