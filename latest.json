@@ -6,5 +6,5 @@
     "Smooth scrolling is now off by default because it made the wheel feel sluggish; you can turn it back on in Settings → Terminal",
     "Fixed: scroll jumps in tile view and after switching tabs"
   ],
-  "download": "https://github.com/amangoel2293/Relay/actions/workflows/build-windows.yml"
+  "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml"
 }
