@@ -1,16 +1,15 @@
 {
-  "version": "1.6.6",
+  "version": "1.6.7",
   "date": "2026-12-18",
   "notes": [
-    "Check Point Gaia support for config backup: Expert mode and clish are both detected",
-    "Fixed: Check Point Expert mode was detected as Palo Alto",
-    "Clearer backup errors that show what the device answered"
+    "Four new themes: Daylight (white), Soft grey (light grey), Graphite (dark grey) and Carbon (near-black). Pick one in Settings → Appearance",
+    "Includes 1.6.6: Check Point backup support"
   ],
   "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml",
   "update": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.6-update.zip",
-    "sha256": "bab16309e282d3d0724a375697dc6dc5bf380701c7fc104311ab50a28f5b01d8",
-    "size": 4810362
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.7-update.zip",
+    "sha256": "25b2d7fbf501bb591d3eab5c0da4b8eda63dd4d9cc4127b110694b7d557d19cd",
+    "size": 4811152
   }
 }
