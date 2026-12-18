@@ -1,9 +1,15 @@
 {
-  "version": "1.6.4",
+  "version": "1.6.5",
   "date": "2026-12-18",
   "notes": [
-    "Fixed: Shift+Insert pasted the clipboard twice",
-    "Includes 1.6.3's improved Import from Xshell for real .xts exports"
+    "Updates now download and install inside Termwick (about 5 MB). Click Download & install, then Restart now",
+    "The download is checked before installing, and your sessions, vault and settings are kept"
   ],
-  "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml"
+  "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml",
+  "update": {
+    "electron": "33.4.11",
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.5-update.zip",
+    "sha256": "3ea6b365f08c13593b7f55dbd03403345c58212f5b14563f9e97639dd7088002",
+    "size": 4810034
+  }
 }
