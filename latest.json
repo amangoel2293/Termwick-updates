@@ -1,9 +1,9 @@
 {
-  "version": "1.6.3",
+  "version": "1.6.4",
   "date": "2026-12-18",
   "notes": [
-    "Import from Xshell now handles real Xshell export files (.xts): folders come through exactly as in Xshell",
-    "Devices saved twice under different names are both imported"
+    "Fixed: Shift+Insert pasted the clipboard twice",
+    "Includes 1.6.3's improved Import from Xshell for real .xts exports"
   ],
   "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml"
 }
