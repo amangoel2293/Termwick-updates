@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
-  "date": "2026-12-16",
+  "version": "1.6.3",
+  "date": "2026-12-18",
   "notes": [
-    "New: Import from Xshell (File → Import from Xshell…). It finds your Xshell sessions automatically and keeps your folders",
-    "Includes 1.6.1's smoother scrolling with many tabs open"
+    "Import from Xshell now handles real Xshell export files (.xts): folders come through exactly as in Xshell",
+    "Devices saved twice under different names are both imported"
   ],
   "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml"
 }
