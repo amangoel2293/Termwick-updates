@@ -1,15 +1,15 @@
 {
-  "version": "1.6.7",
+  "version": "1.6.8",
   "date": "2026-12-18",
   "notes": [
-    "Four new themes: Daylight (white), Soft grey (light grey), Graphite (dark grey) and Carbon (near-black). Pick one in Settings → Appearance",
-    "Includes 1.6.6: Check Point backup support"
+    "Fixed: Download & install didn't actually install (1.6.5–1.6.7). Please install 1.6.8 by hand once: future updates then install inside Termwick",
+    "If an update ever fails, Termwick now tells you why and keeps a log in %APPDATA%\\Termwick\\update.log"
   ],
-  "download": "https://github.com/amangoel2293/Termwick/actions/workflows/build-windows.yml",
-  "update": {
+  "download": "https://github.com/amangoel2293/Termwick/actions/runs/50344470261",
+  "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.7-update.zip",
-    "sha256": "25b2d7fbf501bb591d3eab5c0da4b8eda63dd4d9cc4127b110694b7d557d19cd",
-    "size": 4811152
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.8-update.zip",
+    "sha256": "f4e515a66a95dc6d4a2832d990ed2ce9b452773d6e9c643bf4e687070b581999",
+    "size": 4812744
   }
 }
