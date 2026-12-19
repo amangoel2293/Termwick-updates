@@ -1,15 +1,15 @@
 {
-  "version": "1.6.8",
-  "date": "2026-12-18",
+  "version": "1.6.9",
+  "date": "2026-12-19",
   "notes": [
-    "Fixed: Download & install didn't actually install (1.6.5–1.6.7). Please install 1.6.8 by hand once: future updates then install inside Termwick",
-    "If an update ever fails, Termwick now tells you why and keeps a log in %APPDATA%\\Termwick\\update.log"
+    "Fixed: devices that log in with keyboard-interactive prompts (like \"Enter password:\") could refuse Termwick even though Xshell connects",
+    "Termwick now chooses login methods the way OpenSSH and Xshell do"
   ],
-  "download": "https://github.com/amangoel2293/Termwick/actions/runs/50344470261",
+  "download": "https://github.com/amangoel2293/Termwick-updates",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.8-update.zip",
-    "sha256": "f4e515a66a95dc6d4a2832d990ed2ce9b452773d6e9c643bf4e687070b581999",
-    "size": 4812744
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.9-update.zip",
+    "sha256": "026cbd27e0c41927e6a91f6c9ca04fe5dc7f667abe9b6c0e7e70b042732ef01a",
+    "size": 4813110
   }
 }
