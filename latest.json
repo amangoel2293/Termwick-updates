@@ -1,15 +1,15 @@
 {
-  "version": "1.6.9",
+  "version": "1.6.10",
   "date": "2026-12-19",
   "notes": [
-    "Fixed: devices that log in with keyboard-interactive prompts (like \"Enter password:\") could refuse Termwick even though Xshell connects",
-    "Termwick now chooses login methods the way OpenSSH and Xshell do"
+    "When an SSH connection fails, the tab now shows which stage failed and a short connection trace",
+    "Connect timeout raised to 45 seconds for slow devices"
   ],
   "download": "https://github.com/amangoel2293/Termwick-updates",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.9-update.zip",
-    "sha256": "026cbd27e0c41927e6a91f6c9ca04fe5dc7f667abe9b6c0e7e70b042732ef01a",
-    "size": 4813110
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.10-update.zip",
+    "sha256": "7000069f2ffdb5cb23ee397bb1c697dfb6f3e2b29dcf17329161cffd91780dba",
+    "size": 4813731
   }
 }
