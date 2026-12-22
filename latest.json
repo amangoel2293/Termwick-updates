@@ -1,15 +1,16 @@
 {
-  "version": "1.6.11",
-  "date": "2026-12-19",
+  "version": "1.7.0",
+  "date": "2026-12-22",
   "notes": [
-    "Fixed: backups and command runs gave up after 20 seconds on slow devices (now 45)",
-    "Timeouts in backup results now say which step was stuck"
+    "Five new light themes, and an Automatic theme that follows Windows light/dark mode",
+    "Much faster scrolling on PCs without real graphics acceleration (Remote Desktop, VMs)",
+    "Default login: new sessions and quick connects can use a default credential"
   ],
   "download": "https://github.com/amangoel2293/Termwick-updates",
   "package": {
     "electron": "33.4.11",
-    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.6.11-update.zip",
-    "sha256": "1d852d9c74ee37ce81f2c0adfd334b62d5c01be8e0f738b4f3a30b38f34220f8",
-    "size": 4813906
+    "url": "https://raw.githubusercontent.com/amangoel2293/Termwick-updates/main/updates/Termwick-1.7.0-update.zip",
+    "sha256": "0f0b9285fb069d1d63b97666390247f73a9a7879dd1ce804572347cd9321ed76",
+    "size": 4816509
   }
 }
